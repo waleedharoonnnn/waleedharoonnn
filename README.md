@@ -16,7 +16,7 @@
 
 ## 🧠 About Me
 
-I'm an AI Software Engineer and final-year CS student at **FAST NUCES, Karachi** (2022–2026), focused on building reliable, production-ready AI systems — not just demos.
+I'm an AI Software Engineer and a graduate of **FAST NUCES, Karachi** (2022–2026), focused on building reliable, production-ready AI systems — not just demos.
 
 My work lives at the intersection of **LLM orchestration**, **backend reliability**, and **full-stack delivery**. I care deeply about deterministic fallbacks, agent tracing, and systems that don't break when models misbehave.
 
