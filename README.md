@@ -86,20 +86,6 @@ Natural language to SQL system using schema-aware prompting and LangChain orches
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Waleed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=waleedharoonnnn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=waleedharoonnnn&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=waleedharoonnnn&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 ## 💼 Experience Highlights
 
 **Associate Software Engineer @ EEN Group** *(Nov 2025 – Present)*
